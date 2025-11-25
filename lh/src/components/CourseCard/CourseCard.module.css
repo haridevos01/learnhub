@@ -1,0 +1,21 @@
+@reference "tailwindcss";
+
+.card {
+  @apply bg-white rounded-lg shadow p-4 hover:shadow-lg transition relative overflow-hidden;
+}
+
+.thumb {
+  @apply w-full h-40 object-cover rounded;
+}
+
+.meta {
+  @apply mt-3;
+}
+
+.title {
+  @apply text-lg font-semibold;
+}
+
+.small {
+  @apply text-sm text-gray-500;
+}
